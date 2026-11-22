@@ -233,6 +233,8 @@ begin
     1: FPConfig^.KISSType := KISS_TYPE_RMNC;
     2: FPConfig^.KISSType := KISS_TYPE_TNC2;
     3: FPConfig^.KISSType := KISS_TYPE_PAKRATT232;
+    4: FPConfig^.KISSType := KISS_TYPE_KANTRONICS_VHF;
+    5: FPConfig^.KISSType := KISS_TYPE_KANTRONICS_HF;
   end;
   ApplyConfiguration;
   Close;
@@ -264,6 +266,8 @@ begin
   CBKISSType.Items.Add('RMNC-KISS');
   CBKISSType.Items.Add('TNC2 / TheFirmware');
   CBKISSType.Items.Add('AEA PAKRATT / PK-232');
+  CBKISSType.Items.Add('KANTRONICS VHF');
+  CBKISSType.Items.Add('KANTRONICS HF');
   CBKISSType.ItemIndex := 2;
 
   // fix for wayland
@@ -377,6 +381,10 @@ begin
     CBKISSType.ItemIndex := 1
   else if FPConfig^.KISSType = KISS_TYPE_PAKRATT232 then
     CBKISSType.ItemIndex := 3
+  else if FPConfig^.KISSType = KISS_TYPE_KANTRONICS_VHF then
+    CBKISSType.ItemIndex := 4
+  else if FPConfig^.KISSType = KISS_TYPE_KANTRONICS_HF then
+    CBKISSType.ItemIndex := 5
   else
     CBKISSType.ItemIndex := 2;
 

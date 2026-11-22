@@ -154,6 +154,8 @@ begin
   if (Config^.KISSType <> KISS_TYPE_STANDARD) and
      (Config^.KISSType <> KISS_TYPE_RMNC) and
      (Config^.KISSType <> KISS_TYPE_TNC2) and
+     (Config^.KISSType <> KISS_TYPE_KANTRONICS_VHF) and
+     (Config^.KISSType <> KISS_TYPE_KANTRONICS_HF) and
      (Config^.KISSType <> KISS_TYPE_PAKRATT232) then
     Config^.KISSType := KISS_TYPE_TNC2;
   Config^.KISSPipe := ini.ReadString('KISS', 'pipe', '/tmp/tfkiss_socket' );

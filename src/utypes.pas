@@ -18,6 +18,8 @@ Const
   KISS_TYPE_RMNC = 'rmnc';
   KISS_TYPE_TNC2 = 'tnc2';
   KISS_TYPE_PAKRATT232 = 'pakratt232';
+  KISS_TYPE_KANTRONICS_VHF = 'kantronics_vhf';
+  KISS_TYPE_KANTRONICS_HF = 'kantronics_hf';
 
 type
   TDataQueueProc = procedure(const Channel: Byte; const Data: TBytes;

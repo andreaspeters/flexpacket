@@ -104,8 +104,8 @@ object FKiss: TFKiss
       Top = 246
       Width = 284
       EditLabel.Height = 34
-      EditLabel.Width = 98
-      EditLabel.Caption = 'Socket Path    '
+      EditLabel.Width = 102
+      EditLabel.Caption = 'Socket Path     '
       LabelPosition = lpLeft
       LabelSpacing = 30
       TabOrder = 3

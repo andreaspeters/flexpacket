@@ -816,16 +816,27 @@ begin
   begin
     Rewrite(FileHandle);
     try
-      WriteLn(FileHandle, 'O 3');
-      WriteLn(FileHandle, 'Y 1');
+      WriteLn(FileHandle, 'O 4');
+      WriteLn(FileHandle, 'Y 4');
       WriteLn(FileHandle, '@D 0');
       WriteLn(FileHandle, '@T2 500');
-      WriteLn(FileHandle, '@T3 30000');
+      WriteLn(FileHandle, '@T3 300000');
     finally
       CloseFile(FileHandle);
     end;
   end;
   SetTNCStatusMessage('TNC Init');
+
+  // send needed parameter
+  if FPConfig^.HostmodeType = 'SCS PTC' then
+  begin
+    SendInitCommand(0, 'T 500');
+    SendInitCommand(0, 'F 5000');
+  end
+  else
+  begin
+    SendInitCommand(0, 'T 50');
+  end;
 
   Reset(FileHandle);
   try
@@ -844,17 +855,6 @@ begin
     end;
   finally
     CloseFile(FileHandle);
-  end;
-
-  // send needed parameter
-  if FPConfig^.HostmodeType = 'SCS PTC' then
-  begin
-    SendInitCommand(0, 'T 500');
-    SendInitCommand(0, 'F 5000');
-  end
-  else
-  begin
-    SendInitCommand(0, 'T 50');
   end;
 
   SendInitCommand(0, 'Y '+IntToStr(FPConfig^.MaxChannels));

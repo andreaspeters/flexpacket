@@ -115,7 +115,19 @@ begin
       else if FPConfig^.KISSType = KISS_TYPE_TNC2 then
         TFKISSParameter.Add('-x')
       else if FPConfig^.KISSType = KISS_TYPE_PAKRATT232 then
-        TFKISSParameter.Add('--pakratt232');
+        TFKISSParameter.Add('--pakratt232')
+      else if FPConfig^.KISSType = KISS_TYPE_KANTRONICS_VHF then
+      begin
+        TFKISSParameter.Add('--kantronics-kam');
+        TFKISSParameter.Add('--kantronics-kam-port');
+        TFKISSParameter.Add('0');
+      end
+      else if FPConfig^.KISSType = KISS_TYPE_KANTRONICS_HF then
+      begin
+        TFKISSParameter.Add('--kantronics-kam');
+        TFKISSParameter.Add('--kantronics-kam-port 2');
+        TFKISSParameter.Add('2');
+      end;
     end;
 
     TFKISSParameter.Add('-s');
