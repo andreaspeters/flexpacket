@@ -820,7 +820,7 @@ msgid "by Andreas Peters (DC6AP)"
 msgstr ""
 
 #: ttfinfo.label3.caption
-msgid "v0.8.1"
+msgid "v0.9.0"
 msgstr ""
 
 #: ttfinfo.lfpsourcecode.caption

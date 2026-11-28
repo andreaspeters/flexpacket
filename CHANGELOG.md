@@ -1,6 +1,6 @@
 # Changelog
 
-## master
+## v0.9.0
 
 - ADD: [rf] send an automatic welcome message with the FlexPacket version and
   station callsign after a station connects.

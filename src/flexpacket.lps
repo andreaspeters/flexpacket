@@ -21,7 +21,7 @@
         <UnitName Value="UMain"/>
         <EditorIndex Value="20"/>
         <TopLine Value="2913"/>
-        <CursorPos X="74" Y="2919"/>
+        <CursorPos X="9" Y="2919"/>
         <UsageCount Value="210"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -54,7 +54,7 @@
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="24"/>
         <TopLine Value="30"/>
-        <CursorPos X="82" Y="32"/>
+        <CursorPos X="20" Y="32"/>
         <UsageCount Value="220"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -74,6 +74,7 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="15"/>
+        <TopLine Value="42"/>
         <CursorPos X="19" Y="8"/>
         <UsageCount Value="206"/>
         <Loaded Value="True"/>
@@ -127,7 +128,7 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="4"/>
         <TopLine Value="412"/>
-        <CursorPos X="98" Y="435"/>
+        <CursorPos X="44" Y="435"/>
         <UsageCount Value="214"/>
         <Loaded Value="True"/>
       </Unit>
@@ -152,7 +153,7 @@
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="13"/>
         <TopLine Value="101"/>
-        <CursorPos X="31" Y="128"/>
+        <CursorPos X="30" Y="128"/>
         <UsageCount Value="201"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -216,16 +217,15 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="22"/>
         <TopLine Value="239"/>
-        <CursorPos X="25" Y="267"/>
+        <CursorPos X="19" Y="267"/>
         <UsageCount Value="200"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="ukissmode.pas"/>
         <IsPartOfProject Value="True"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="18"/>
-        <TopLine Value="106"/>
+        <TopLine Value="107"/>
         <CursorPos X="31" Y="129"/>
         <UsageCount Value="201"/>
         <Loaded Value="True"/>
@@ -257,7 +257,7 @@
         <UnitName Value="uCmdBoxCustom"/>
         <EditorIndex Value="7"/>
         <TopLine Value="267"/>
-        <CursorPos X="72" Y="275"/>
+        <CursorPos X="8" Y="275"/>
         <UsageCount Value="379"/>
         <Loaded Value="True"/>
       </Unit>
@@ -280,8 +280,9 @@
         <ComponentName Value="TFEditor"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="11"/>
-        <TopLine Value="91"/>
+        <TopLine Value="31"/>
         <CursorPos Y="100"/>
         <UsageCount Value="267"/>
         <Loaded Value="True"/>
@@ -317,7 +318,7 @@
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="21"/>
         <TopLine Value="37"/>
-        <CursorPos X="86" Y="12"/>
+        <CursorPos X="27" Y="12"/>
         <UsageCount Value="97"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -372,16 +373,12 @@
         <UnitName Value="uCmdBox"/>
         <EditorIndex Value="28"/>
         <TopLine Value="3052"/>
-        <CursorPos X="29" Y="3053"/>
+        <CursorPos X="7" Y="3053"/>
         <UsageCount Value="35"/>
         <Loaded Value="True"/>
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="867" Column="27" TopLine="849"/>
-      </Position>
       <Position>
         <Filename Value="umain.pas"/>
         <Caret Line="203" Column="35" TopLine="191"/>
@@ -497,6 +494,10 @@
       <Position>
         <Filename Value="uini.pas"/>
         <Caret Line="158" Column="39" TopLine="139"/>
+      </Position>
+      <Position>
+        <Filename Value="uinfo.pas"/>
+        <Caret Line="8" Column="19"/>
       </Position>
     </JumpHistory>
     <RunParams>
