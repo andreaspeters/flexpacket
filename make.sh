@@ -2,6 +2,20 @@
 
 function priv_lazbuild
 (
+    declare -a lazbuild_args=()
+    source /etc/os-release
+
+    if [[ "${ID:?}" == debian || "${ID}" == ubuntu ]]; then
+        if ! dpkg -s libbluetooth-dev >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y libbluetooth-dev
+        fi
+    fi
+
+    if [[ -n "${LAZARUS_DIR:-}" ]]; then
+        lazbuild_args+=(--lazarusdir="${LAZARUS_DIR}")
+    fi
+
     if ! command -v lazbuild >/dev/null 2>&1; then
         source /etc/os-release
 
@@ -30,7 +44,8 @@ function priv_lazbuild
                 )
 
                 TMPDIR="build"
-                pushd "${TMPDIR}" >/dev/null
+                mkdir -p -- "${TMPDIR}" || exit "$?"
+                pushd "${TMPDIR}" >/dev/null || exit "$?"
 
                 for p in "${QT6[@]}"; do
                     wget -nc -L "${QT6_URL}/${p}" -O ${p} || true
@@ -67,8 +82,8 @@ function priv_lazbuild
             while read -r; do
                 if [[ -n "${REPLY}" ]] &&
                    ! [[ -d "${VAR[use]}/${REPLY}" ]] &&
-                   ! lazbuild --verbose-pkgsearch "${REPLY}" &&
-                   ! lazbuild --add-package "${REPLY}"; then
+                   ! lazbuild "${lazbuild_args[@]}" --verbose-pkgsearch "${REPLY}" &&
+                   ! lazbuild "${lazbuild_args[@]}" --add-package "${REPLY}"; then
                     (
                         declare -A TMP=(
                             [url]="https://packages.lazarus-ide.org/${REPLY}.zip"
@@ -85,23 +100,25 @@ function priv_lazbuild
         fi
 
         find "${VAR[use]}" -type f -name '*.lpk' -printf '\033[32m\tadd package link\t%p\033[0m\n' -exec \
-            lazbuild --add-package-link {} + 1>&2
+            lazbuild "${lazbuild_args[@]}" --add-package-link {} + 1>&2
     fi
 
     declare -i errors=0
 
     while read -r; do
         TMP_OUT="$(mktemp)"
-        if lazbuild --build-all --verbose --recursive \
+        if lazbuild "${lazbuild_args[@]}" --build-all --verbose --recursive \
             --no-write-project \
             --build-mode='release' \
             --widgetset='qt6' \
-            "${REPLY}" >"${TMP_OUT}"; then
+            "${REPLY}" >"${TMP_OUT}" 2>&1; then
             printf '\x1b[32m\t[%s]\t%s\x1b[0m\n' "$?" "${REPLY}"
             grep --color='always' 'Linking' "${TMP_OUT}"
         else
-            printf '\x1b[31m\t[%s]\t%s\x1b[0m\n' "$?" "${REPLY}"
-            grep --color='always' -E '(Error|Fatal):' "${TMP_OUT}"
+            build_status=$?
+            printf '\x1b[31m\t[%s]\t%s\x1b[0m\n' "${build_status}" "${REPLY}"
+            printf '\nFull lazbuild output for %s:\n' "${REPLY}" >&2
+            cat "${TMP_OUT}" >&2
             ((errors+=1))
         fi 1>&2
         rm -f "${TMP_OUT}"
@@ -124,12 +141,24 @@ function priv_main
     fi
 )
 
+backup_dir=""
+
+function priv_cleanup
+{
+	status=$?
+	trap - EXIT
+	if [[ -n "${backup_dir}" && -d "${backup_dir}/backup" ]]; then
+		mv "${backup_dir}/backup" src/backup || status=$?
+		rmdir "${backup_dir}" || status=$?
+	fi
+	exit "${status}"
+}
+
+trap priv_cleanup EXIT
+
 if [ -d "src/backup" ]; then
-	mv src/backup /tmp/backup
+	backup_dir="$(mktemp -d "${TMPDIR:-/tmp}/flexpacket-backup.XXXXXXXX")"
+	mv src/backup "${backup_dir}/backup"
 fi
 
 priv_main "${@}"
-
-if [ -d "/tmp/backup" ]; then
-	mv /tmp/backup src/backup
-fi

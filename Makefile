@@ -5,8 +5,7 @@
 all: build
 
 nix:
-	-bash make.sh build || true
-	lazbuild --build-all --verbose --recursive --no-write-project --build-mode='release' --widgetset='qt6' --lazarusdir=${LAZARUS_DIR}  src/flexpacket.lpi 
+	LAZARUS_DIR="$(LAZARUS_DIR)" bash make.sh build
 
 build: debian12 debian13 ubuntu22 ubuntu24
 
