@@ -12,7 +12,7 @@ uses
   Interfaces, // this includes the LCL widgetset
   Forms, printer4lazarus, UMain, umycallsign, LazSerialPort, utnc,
   uinfo, uterminalsettings, uresize, uini, uaddressbook, uagwpeclient,
-  uagw, ufileupload, u7plus, ukiss, cmdbox,
+  uagw, ufileupload, ukiss, cmdbox,
   ulistmails, ueditor, uconvers, bluetoothlaz, umheard, uanalyze,
 uextendedhostmode;
 
@@ -31,7 +31,6 @@ begin
   Application.CreateForm(TTFAdressbook, TFAdressbook);
   Application.CreateForm(TFAGW, FAGW);
   Application.CreateForm(TFFileUpload, FFileUpload);
-  Application.CreateForm(TF7Plus, F7Plus);
   Application.CreateForm(TFKiss, FKiss);
   Application.CreateForm(TFListMails, FListMails);
   Application.CreateForm(TTFEditor, TFEditor);

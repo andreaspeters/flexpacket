@@ -1,5 +1,9 @@
 # Changelog
 
+## master
+
+- CHANGE: user external 7plus gui to create 7plus files
+
 ## v0.9.0
 
 - ADD: [rf] send an automatic welcome message with the FlexPacket version and

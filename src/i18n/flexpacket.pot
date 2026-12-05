@@ -1,43 +1,6 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: tf7plus.bpdefaultbuttons.okbutton.caption
-msgid "&Generate"
-msgstr ""
-
-#: tf7plus.caption
-msgid "FlexPacket - 7Plus"
-msgstr ""
-
-#: tf7plus.groupbox1.caption
-msgctxt "tf7plus.groupbox1.caption"
-msgid "7Plus"
-msgstr ""
-
-#: tf7plus.label1.caption
-msgid "Bytes"
-msgstr ""
-
-#: tf7plus.label2.caption
-msgid "Amount"
-msgstr ""
-
-#: tf7plus.ledestinationdirectory.editlabel.caption
-msgid "Destination Directory"
-msgstr ""
-
-#: tf7plus.lesourcefile.editlabel.caption
-msgid "Source File"
-msgstr ""
-
-#: tf7plus.rbparts.caption
-msgid "Amount of Parts"
-msgstr ""
-
-#: tf7plus.rbpartsize.caption
-msgid "Part Size"
-msgstr ""
-
 #: tfagw.caption
 msgid "FlexPacket - AGW Settings"
 msgstr ""

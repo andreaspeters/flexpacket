@@ -10,7 +10,7 @@ uses
   uhostmode, umycallsign, utnc, utypes, uinfo, uterminalsettings, Base64,
   uresize, uini, uaddressbook, uagwpeclient, uagw, ufileupload,
   System.UITypes, uextendedhostmode,
-  u7plus, LCLIntf, RegExpr, Process, upipes, LCLType, LMessages, PairSplitter,
+  LCLIntf, RegExpr, Process, upipes, LCLType, LMessages, PairSplitter,
   ukissmode, ukiss, MD5, ulistmails, LConvEncoding, ueditor, uconvers, uanalyze,
   UniqueInstance, ucommands, umheard, ufileprotocol, uyapp, uyappc, udidadit;
 
@@ -1063,8 +1063,8 @@ end;
 }
 procedure TFMain.MIGet7PlusClick(Sender: TObject);
 begin
-  if not OpenURL('https://github.com/andreaspeters/7plus') then
-    ShowMessage('Could not open URL: https://github.com/andreaspeters/7plus');
+  if not OpenURL('https://github.com/andreaspeters/7plus-gui') then
+    ShowMessage('Could not open URL: https://github.com/andreaspeters/7plus-gui');
 end;
 
 {
@@ -1204,12 +1204,25 @@ begin
 end;
 
 procedure TFMain.act7PlusClick(Sender: TObject);
+var run: TProcess;
 begin
-  F7Plus.SetConfig(@FPConfig);
-  if F7Plus.Showing then
-    F7Plus.Hide
-  else
-    F7Plus.Show;
+  if not FileExists(FPConfig.Executable7Plus) then
+  begin
+    ShowMessage('7Plus GUI not found.');
+    Exit;
+  end;
+
+  run := TProcess.Create(nil);
+  try
+    run.Executable := FPConfig.Executable7Plus;
+    run.CurrentDirectory := FPConfig.Directory7Plus;
+
+    run.Options := [poNoConsole, poDetached];
+    run.Execute;
+  finally
+    run.Free;
+  end;
+  Close;
 end;
 
 {
