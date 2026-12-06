@@ -2273,6 +2273,78 @@ begin
 end;
 
 {
+  StripMailANSI
+
+  RemoveANSICodes() in utypes ends the sequence at the '[' of a CSI sequence,
+  leaving e.g. '34m' in front of the callsign. Strip CSI sequences properly so
+  the regex group 1 stays the real callsign.
+}
+function StripMailANSI(const S: ansistring): ansistring;
+var
+  i: Integer;
+  InEsc, AfterBracket: Boolean;
+begin
+  Result := '';
+  InEsc := False;
+  AfterBracket := False;
+  for i := 1 to Length(S) do
+  begin
+    if S[i] = #27 then
+    begin
+      InEsc := True;
+      AfterBracket := False;
+    end
+    else if InEsc then
+    begin
+      if AfterBracket then
+      begin
+        if (S[i] >= '@') and (S[i] <= '~') then InEsc := False;
+      end
+      else if S[i] = '[' then
+        AfterBracket := True
+      else if (S[i] >= '@') and (S[i] <= '~') then
+        InEsc := False;
+    end
+    else
+      Result := Result + S[i];
+  end;
+end;
+
+{
+  MailHeaderInData
+
+  Search every line of the drained chunk for a mail header. RemoveNonPrintable()
+  removes CR/LF as well, so an anchored regex on the cleaned whole chunk can
+  only ever match a header at position 1. The next mail usually starts after
+  trailing lines of the previous mail or a BBS prompt, i.e. inside the chunk.
+}
+function MailHeaderInData(const Data: ansistring; Regex: TRegExpr): Boolean;
+var
+  LineStart, LineEnd: Integer;
+  LineText: ansistring;
+begin
+  Result := False;
+  LineStart := 1;
+  while LineStart <= Length(Data) do
+  begin
+    LineEnd := LineStart;
+    while (LineEnd <= Length(Data)) and (Data[LineEnd] <> #13) and
+          (Data[LineEnd] <> #10) do
+      Inc(LineEnd);
+
+    LineText := RemoveNonPrintable(StripMailANSI(
+      Copy(Data, LineStart, LineEnd - LineStart)));
+    if Regex.Exec(LineText) then
+      Exit(True);
+
+    LineStart := LineEnd;
+    while (LineStart <= Length(Data)) and
+          ((Data[LineStart] = #13) or (Data[LineStart] = #10)) do
+      Inc(LineStart);
+  end;
+end;
+
+{
   StoreMail
 
   Check if "Data" in "Channel" is a mail message. If it's so, store it
@@ -2306,7 +2378,9 @@ begin
       '^(\S+).*>.*(\S+).*(\d{2}\.\d{2}\.\d{2}) (\d{2}:\d{2}z) (\d+) Lines (\d+) Bytes.*';
     Regex.ModifierI := True;
 
-    if Regex.Exec(AText) then
+    // Do not match against RemoveNonPrintable(Data): that removes CR/LF, so
+    // the '^' anchor would only ever see a header at position 1 of the chunk.
+    if MailHeaderInData(Data, Regex) then
     begin
       // if the download is already enabled, then the prev download
       // has lesser lines as the header said. maybe the file is unfinished.

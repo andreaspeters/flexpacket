@@ -61,8 +61,9 @@
       <Unit>
         <Filename Value="utypes.pas"/>
         <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
         <EditorIndex Value="25"/>
-        <CursorPos X="24" Y="22"/>
+        <CursorPos X="6" Y="5"/>
         <UsageCount Value="357"/>
         <Loaded Value="True"/>
       </Unit>
@@ -161,7 +162,7 @@
         <Filename Value="filetransfer/uautobin.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="5"/>
-        <UsageCount Value="139"/>
+        <UsageCount Value="146"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -169,14 +170,14 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="26"/>
         <TopLine Value="34"/>
-        <UsageCount Value="93"/>
+        <UsageCount Value="100"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="filetransfer/uyappc.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="27"/>
-        <UsageCount Value="93"/>
+        <UsageCount Value="100"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -185,7 +186,7 @@
         <EditorIndex Value="9"/>
         <TopLine Value="2"/>
         <CursorPos Y="34"/>
-        <UsageCount Value="93"/>
+        <UsageCount Value="100"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -193,7 +194,7 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="12"/>
         <CursorPos X="37" Y="11"/>
-        <UsageCount Value="93"/>
+        <UsageCount Value="100"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -251,7 +252,6 @@
         <ComponentName Value="FListMails"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="19"/>
         <TopLine Value="336"/>
         <CursorPos X="35" Y="240"/>
@@ -303,7 +303,7 @@
         <EditorIndex Value="21"/>
         <TopLine Value="103"/>
         <CursorPos X="27" Y="12"/>
-        <UsageCount Value="98"/>
+        <UsageCount Value="105"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -316,7 +316,7 @@
         <EditorIndex Value="4"/>
         <TopLine Value="391"/>
         <CursorPos X="79" Y="406"/>
-        <UsageCount Value="68"/>
+        <UsageCount Value="75"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -329,7 +329,7 @@
         <EditorIndex Value="11"/>
         <TopLine Value="101"/>
         <CursorPos X="60" Y="114"/>
-        <UsageCount Value="57"/>
+        <UsageCount Value="64"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -338,7 +338,7 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="39" Y="6"/>
-        <UsageCount Value="93"/>
+        <UsageCount Value="100"/>
       </Unit>
       <Unit>
         <Filename Value="u7plus.pas"/>
@@ -348,18 +348,18 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="21"/>
         <CursorPos X="33" Y="118"/>
-        <UsageCount Value="201"/>
+        <UsageCount Value="200"/>
       </Unit>
       <Unit>
         <Filename Value="uautobin.pas"/>
-        <UsageCount Value="31"/>
+        <UsageCount Value="30"/>
       </Unit>
       <Unit>
         <Filename Value="../../../../fpcupdeluxe/lazarus/lcl/include/control.inc"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="3993"/>
         <CursorPos X="25" Y="4033"/>
-        <UsageCount Value="11"/>
+        <UsageCount Value="10"/>
       </Unit>
       <Unit>
         <Filename Value="../../../../fpcupdeluxe/lazarus/components/synedit/synedit.pp"/>
@@ -367,7 +367,7 @@
         <EditorIndex Value="-1"/>
         <TopLine Value="5063"/>
         <CursorPos Y="5075"/>
-        <UsageCount Value="7"/>
+        <UsageCount Value="6"/>
       </Unit>
       <Unit>
         <Filename Value="../../cmdline/ucmdbox.pas"/>
@@ -375,7 +375,7 @@
         <EditorIndex Value="28"/>
         <TopLine Value="3052"/>
         <CursorPos X="7" Y="3053"/>
-        <UsageCount Value="35"/>
+        <UsageCount Value="38"/>
         <Loaded Value="True"/>
       </Unit>
     </Units>

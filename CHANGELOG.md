@@ -2,7 +2,8 @@
 
 ## master
 
-- CHANGE: user external 7plus gui to create 7plus files
+- CHANGE: user external 7plus gui to create 7plus files.
+- FIX: [mail] automail download progressbar now supports also multimail download (r 1-10).
 
 ## v0.9.0
 
