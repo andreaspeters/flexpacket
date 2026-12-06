@@ -14,7 +14,7 @@ uses
   uinfo, uterminalsettings, uresize, uini, uaddressbook, uagwpeclient,
   uagw, ufileupload, ukiss, cmdbox,
   ulistmails, ueditor, uconvers, bluetoothlaz, umheard, uanalyze,
-uextendedhostmode;
+uextendedhostmode, ufileprotocol;
 
 {$R *.res}
 

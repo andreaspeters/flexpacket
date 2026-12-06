@@ -1222,7 +1222,6 @@ begin
   finally
     run.Free;
   end;
-  Close;
 end;
 
 {

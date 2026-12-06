@@ -18,10 +18,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="UMain"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="19"/>
-        <TopLine Value="1198"/>
-        <CursorPos X="41" Y="1211"/>
+        <EditorIndex Value="20"/>
+        <TopLine Value="1206"/>
+        <CursorPos X="7" Y="1224"/>
         <UsageCount Value="210"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -29,7 +28,7 @@
       <Unit>
         <Filename Value="uhostmode.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="13"/>
+        <EditorIndex Value="14"/>
         <TopLine Value="807"/>
         <CursorPos X="31" Y="819"/>
         <UsageCount Value="214"/>
@@ -52,7 +51,7 @@
         <ComponentName Value="TFTNC"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="23"/>
+        <EditorIndex Value="24"/>
         <TopLine Value="183"/>
         <CursorPos X="20" Y="32"/>
         <UsageCount Value="220"/>
@@ -62,7 +61,7 @@
       <Unit>
         <Filename Value="utypes.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="24"/>
+        <EditorIndex Value="25"/>
         <CursorPos X="24" Y="22"/>
         <UsageCount Value="357"/>
         <Loaded Value="True"/>
@@ -73,7 +72,7 @@
         <ComponentName Value="TFInfo"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="14"/>
+        <EditorIndex Value="15"/>
         <TopLine Value="42"/>
         <CursorPos X="19" Y="8"/>
         <UsageCount Value="206"/>
@@ -86,7 +85,7 @@
         <ComponentName Value="TFTerminalSettings"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="22"/>
+        <EditorIndex Value="23"/>
         <TopLine Value="185"/>
         <CursorPos X="13" Y="134"/>
         <UsageCount Value="207"/>
@@ -104,7 +103,7 @@
       <Unit>
         <Filename Value="uini.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="15"/>
+        <EditorIndex Value="16"/>
         <TopLine Value="139"/>
         <CursorPos X="48" Y="158"/>
         <UsageCount Value="202"/>
@@ -151,7 +150,7 @@
         <ComponentName Value="FFileUpload"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="12"/>
+        <EditorIndex Value="13"/>
         <TopLine Value="278"/>
         <CursorPos X="69" Y="130"/>
         <UsageCount Value="201"/>
@@ -162,22 +161,22 @@
         <Filename Value="filetransfer/uautobin.pas"/>
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="5"/>
-        <UsageCount Value="138"/>
+        <UsageCount Value="139"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="filetransfer/uyapp.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="25"/>
+        <EditorIndex Value="26"/>
         <TopLine Value="34"/>
-        <UsageCount Value="92"/>
+        <UsageCount Value="93"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="filetransfer/uyappc.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="26"/>
-        <UsageCount Value="92"/>
+        <EditorIndex Value="27"/>
+        <UsageCount Value="93"/>
         <Loaded Value="True"/>
       </Unit>
       <Unit>
@@ -186,33 +185,21 @@
         <EditorIndex Value="9"/>
         <TopLine Value="2"/>
         <CursorPos Y="34"/>
-        <UsageCount Value="92"/>
+        <UsageCount Value="93"/>
         <Loaded Value="True"/>
-      </Unit>
-      <Unit>
-        <Filename Value="filetransfer/ufileprotocol.pas"/>
-        <IsPartOfProject Value="True"/>
-        <UsageCount Value="92"/>
       </Unit>
       <Unit>
         <Filename Value="filetransfer/ufiletransfer.pas"/>
         <IsPartOfProject Value="True"/>
-        <UsageCount Value="92"/>
-      </Unit>
-      <Unit>
-        <Filename Value="u7plus.pas"/>
-        <ComponentName Value="F7Plus"/>
-        <HasResources Value="True"/>
-        <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="21"/>
-        <CursorPos X="33" Y="118"/>
-        <UsageCount Value="201"/>
+        <EditorIndex Value="12"/>
+        <CursorPos X="37" Y="11"/>
+        <UsageCount Value="93"/>
+        <Loaded Value="True"/>
       </Unit>
       <Unit>
         <Filename Value="upipes.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="21"/>
+        <EditorIndex Value="22"/>
         <TopLine Value="239"/>
         <CursorPos X="19" Y="267"/>
         <UsageCount Value="200"/>
@@ -221,7 +208,7 @@
       <Unit>
         <Filename Value="ukissmode.pas"/>
         <IsPartOfProject Value="True"/>
-        <EditorIndex Value="17"/>
+        <EditorIndex Value="18"/>
         <TopLine Value="107"/>
         <CursorPos X="31" Y="129"/>
         <UsageCount Value="201"/>
@@ -233,7 +220,7 @@
         <ComponentName Value="FKiss"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="16"/>
+        <EditorIndex Value="17"/>
         <TopLine Value="374"/>
         <CursorPos X="44" Y="234"/>
         <UsageCount Value="309"/>
@@ -264,9 +251,10 @@
         <ComponentName Value="FListMails"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="18"/>
-        <TopLine Value="167"/>
-        <CursorPos Y="179"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="19"/>
+        <TopLine Value="336"/>
+        <CursorPos X="35" Y="240"/>
         <UsageCount Value="303"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
@@ -312,10 +300,10 @@
         <ComponentName Value="FMHeard"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <EditorIndex Value="20"/>
-        <TopLine Value="37"/>
+        <EditorIndex Value="21"/>
+        <TopLine Value="103"/>
         <CursorPos X="27" Y="12"/>
-        <UsageCount Value="97"/>
+        <UsageCount Value="98"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -326,9 +314,9 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <EditorIndex Value="4"/>
-        <TopLine Value="357"/>
-        <CursorPos X="30" Y="378"/>
-        <UsageCount Value="67"/>
+        <TopLine Value="391"/>
+        <CursorPos X="79" Y="406"/>
+        <UsageCount Value="68"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit>
@@ -341,9 +329,26 @@
         <EditorIndex Value="11"/>
         <TopLine Value="101"/>
         <CursorPos X="60" Y="114"/>
-        <UsageCount Value="56"/>
+        <UsageCount Value="57"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="filetransfer/ufileprotocol.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="39" Y="6"/>
+        <UsageCount Value="93"/>
+      </Unit>
+      <Unit>
+        <Filename Value="u7plus.pas"/>
+        <ComponentName Value="F7Plus"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="21"/>
+        <CursorPos X="33" Y="118"/>
+        <UsageCount Value="201"/>
       </Unit>
       <Unit>
         <Filename Value="uautobin.pas"/>
@@ -367,7 +372,7 @@
       <Unit>
         <Filename Value="../../cmdline/ucmdbox.pas"/>
         <UnitName Value="uCmdBox"/>
-        <EditorIndex Value="27"/>
+        <EditorIndex Value="28"/>
         <TopLine Value="3052"/>
         <CursorPos X="7" Y="3053"/>
         <UsageCount Value="35"/>
@@ -375,62 +380,6 @@
       </Unit>
     </Units>
     <JumpHistory HistoryIndex="29">
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="840" Column="48" TopLine="833"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="15" Column="52" TopLine="3"/>
-      </Position>
-      <Position>
-        <Filename Value="uhostmode.pas"/>
-        <Caret Line="48" Column="21" TopLine="32"/>
-      </Position>
-      <Position>
-        <Filename Value="uhostmode.pas"/>
-        <Caret Line="811" Column="73" TopLine="800"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="537" Column="85" TopLine="531"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1759" Column="19" TopLine="1739"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1761" Column="19" TopLine="1741"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1759" Column="19" TopLine="1741"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1791" Column="20" TopLine="1771"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1792" Column="20" TopLine="1772"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1817" Column="22" TopLine="1797"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="1833" Column="22" TopLine="1814"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="2252" Column="13" TopLine="2232"/>
-      </Position>
-      <Position>
-        <Filename Value="umain.pas"/>
-        <Caret Line="2258" Column="13" TopLine="2238"/>
-      </Position>
       <Position>
         <Filename Value="umain.pas"/>
         <Caret Line="2329" Column="17" TopLine="2325"/>
@@ -494,6 +443,62 @@
       <Position>
         <Filename Value="umain.pas"/>
         <Caret Line="1214" Column="3" TopLine="1206"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="6" Column="56"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="15" Column="37"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="41" Column="18" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="1397" Column="23" TopLine="1384"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="15" Column="48"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="1397" Column="25" TopLine="1374"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="1284" Column="63" TopLine="1269"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="1397" Column="28" TopLine="1374"/>
+      </Position>
+      <Position>
+        <Filename Value="uanalyze.pas"/>
+        <Caret Line="84" Column="27" TopLine="63"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="15" Column="37"/>
+      </Position>
+      <Position>
+        <Filename Value="filetransfer/ufiletransfer.pas"/>
+        <Caret Line="11" Column="37"/>
+      </Position>
+      <Position>
+        <Filename Value="umain.pas"/>
+        <Caret Line="15" Column="77"/>
+      </Position>
+      <Position>
+        <Filename Value="ulistmails.pas"/>
+        <Caret Line="17" Column="17" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="ulistmails.pas"/>
+        <Caret Line="45" Column="27" TopLine="22"/>
       </Position>
     </JumpHistory>
     <RunParams>
